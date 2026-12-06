@@ -1,1 +1,1 @@
-# Ses-retimivey-netimi
+# Ami tasarım
